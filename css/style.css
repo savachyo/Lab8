@@ -1,0 +1,122 @@
+/* Базовий чорно-червоний градієнт на фон */
+body {
+    background: linear-gradient(135deg, #0a0a0a 0%, #4a0000 100%);
+    background-attachment: fixed;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Навігаційна панель */
+.custom-navbar {
+    background-color: rgba(5, 5, 5, 0.95);
+    border-bottom: 2px solid #ff1a1a;
+    box-shadow: 0 4px 15px rgba(255, 26, 26, 0.2);
+}
+
+.custom-navbar .navbar-brand,
+.custom-navbar .nav-link {
+    color: #ffffff !important;
+    transition: color 0.3s;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #ff1a1a !important;
+}
+
+/* Заголовок сторінки */
+.page-header {
+    margin-top: 40px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+}
+
+.page-header p {
+    color: #ffcccc;
+}
+
+/* Напівпрозорі панелі для контенту (Glassmorphism) */
+.glass-panel {
+    background-color: rgba(15, 15, 15, 0.7);
+    border: 1px solid rgba(255, 26, 26, 0.3);
+    border-radius: 10px;
+    padding: 25px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Горизонтальне меню (Вкладки) */
+.custom-nav-pills {
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid rgba(255, 26, 26, 0.2);
+}
+
+.custom-nav-pills .nav-link {
+    color: #fff;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.custom-nav-pills .nav-link:hover {
+    background-color: rgba(255, 26, 26, 0.2);
+}
+
+.custom-nav-pills .nav-link.active {
+    background-color: #ff1a1a;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(255, 26, 26, 0.5);
+}
+
+/* Елементи форм */
+.form-control, .form-select {
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 1px solid #555;
+    color: #fff;
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    border-color: #ff1a1a;
+    box-shadow: 0 0 8px rgba(255, 26, 26, 0.6);
+}
+
+.form-control::placeholder {
+    color: #888;
+}
+
+/* Кастомна червона кнопка */
+.btn-custom-red {
+    background-color: #ff1a1a;
+    color: #fff;
+    border: none;
+    transition: all 0.3s;
+    width: 100%; /* Кнопка на всю ширину */
+}
+
+.btn-custom-red:hover {
+    background-color: #cc0000;
+    color: #fff;
+    box-shadow: 0 0 15px #ff1a1a;
+}
+
+/* Футер */
+footer {
+    background-color: rgba(5, 5, 5, 0.95);
+    border-top: 2px solid #ff1a1a;
+    color: #ccc;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: auto;
+}
